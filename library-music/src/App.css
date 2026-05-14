@@ -1,0 +1,136 @@
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-image: url('../src/components/img/music_background.jpg');
+    background-size: cover;
+    background-position-y: 26%;
+    height: 170px;
+    margin: none;
+
+    h1 {
+        font-family: "Limelight", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        color: #fff;
+        font-size: 40px;
+    }
+}
+
+.logo__img {
+    img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+.main__navegation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    background-image: linear-gradient(to right, #4ec2bc, #008080);
+    justify-content: space-around;
+
+    p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 18px;
+        font-weight: 700;
+        font-family: "Elms Sans", sans-serif;
+
+        img {
+            width: 40px;
+            height: 40px;
+            background-color: #fff;
+            border-radius: 50%;
+            padding: 10px;
+        }
+    }
+}
+
+main {
+    width: 100%;
+
+    h2 {
+        font-family: "Elms Sans", sans-serif;
+        color: #005353;
+    }
+
+    .main__songs {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+
+        .song {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+
+            img {
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                cursor: pointer;
+            }
+
+            h3 {
+                font-family: "Elms Sans", sans-serif;
+                font-weight: 700;
+                color: #005353;
+            }
+        }
+    }
+}
+
+.song__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    background-image: linear-gradient(to right, #650d05, #2d6e57);
+    padding: 15px;
+    height: 200px;
+    box-sizing: border-box;
+
+    div {   
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+
+        h2 {
+            font-family: "Elms Sans", sans-serif;
+            color: #fff;
+        }
+
+        img {
+            width: 40px;
+            height: 40px;
+            padding: 10px;
+        }
+    }
+
+    p {
+        font-family: "Elms Sans", sans-serif;
+        color: #fff;
+        width: 50%;
+        text-align: center;
+        align-self: center;
+    }
+}
