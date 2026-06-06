@@ -42,15 +42,19 @@ header {
     background-image: linear-gradient(to right, #4ec2bc, #008080);
     justify-content: space-around;
 
-    p {
+    .navegation__link {
         display: flex;
         align-items: center;
         gap: 10px;
         font-size: 18px;
         font-weight: 700;
         font-family: "Elms Sans", sans-serif;
+        padding: 10px;
+        color: #fff;
+        text-decoration: none;
+        cursor: pointer;
 
-        img {
+        .navegation__image {
             width: 40px;
             height: 40px;
             background-color: #fff;
@@ -92,6 +96,7 @@ main {
                 font-family: "Elms Sans", sans-serif;
                 font-weight: 700;
                 color: #005353;
+                font-size: 20px;
             }
         }
     }
@@ -105,8 +110,9 @@ main {
     margin-top: 30px;
     background-image: linear-gradient(to right, #650d05, #2d6e57);
     padding: 15px;
-    height: 200px;
+    height: 350px;
     box-sizing: border-box;
+    width: 45%;
 
     div {   
         display: flex;
@@ -129,8 +135,84 @@ main {
     p {
         font-family: "Elms Sans", sans-serif;
         color: #fff;
-        width: 50%;
+        width: 100%;
         text-align: center;
         align-self: center;
+    }
+}
+
+.info__details {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    gap: 5px;
+}
+
+.song__info--found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    background-image: linear-gradient(to right, #2d6e57, #650d05);
+    padding: 15px;
+    height: 350px;
+    box-sizing: border-box;
+    width: 65%;
+
+    div {   
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+
+        h2 {
+            font-family: "Elms Sans", sans-serif;
+            color: #fff;
+        }
+
+        img {
+            width: 40px;
+            height: 40px;
+            padding: 10px;
+        }
+    }
+
+    p {
+        font-family: "Elms Sans", sans-serif;
+        color: #fff;
+        width: 100%;
+        text-align: center;
+        align-self: center;
+    }
+}
+
+.library__content {
+    background-color: #005353;
+    padding: 20px;
+    margin-top: 10px;
+    text-align: center;
+
+    h2 {
+        font-family: "Elms Sans", sans-serif;
+        color: #fff;
+        font-size: 24px;
+        align-items: center;
+        display: flex;
+        gap: 10px;
+        width: 100%;
+        justify-content: center;
+
+        img {
+            width: 40px;
+            height: 40px;
+        }
+    }
+
+    p {
+        font-family: "Elms Sans", sans-serif;
+        color: #fff;
     }
 }

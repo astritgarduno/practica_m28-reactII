@@ -1,0 +1,74 @@
+.song__info--found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    background-image: linear-gradient(to right, #2d6e57, #650d05);
+    padding: 15px;
+    height: 350px;
+    box-sizing: border-box;
+    width: 65%;
+
+    div {   
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+
+        h2 {
+            font-family: "Elms Sans", sans-serif;
+            color: #fff;
+        }
+
+        img {
+            width: 40px;
+            height: 40px;
+            padding: 10px;
+        }
+    }
+
+    p {
+        font-family: "Elms Sans", sans-serif;
+        color: #fff;
+        width: 100%;
+        text-align: center;
+        align-self: center;
+    }
+
+    .song__img--selected {
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+    }
+
+    .song__info--detail {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .library__icon {
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+    }
+
+    .song__title {
+        display: 'flex';
+        width: '100%';
+        justify-content: 'center';
+        align-self: 'center';
+        text-align: 'center';
+    }
+}
+
+.song__container--selected {
+    width: '200px';
+    height: '160px';
+    border-radius: '40px';
+}

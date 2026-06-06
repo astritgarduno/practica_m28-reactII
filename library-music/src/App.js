@@ -1,36 +1,60 @@
-import React, { Component } from 'react';
+import React, { useState, useEffect } from 'react';
 import Header from "./components/Header/index.js";
 import Songs from "./components/Songs/index.js";
 import './App.css';
+import SearchResults from './components/SearchResults/index.js';
+import SongsSelected from './components/SongSelected/index.js';
 
-class App extends Component {
-  constructor(props) {
-    super(props);
-    this.state = {
-      selectedSinger: null // Guarda el cantante seleccionado
-    };
+function App() {
+  const [selectedArtist, setSelectedArtist] = useState(null);
 
-    this.handleSingerClick = this.handleSingerClick.bind(this);
-  }
-
-  handleSingerClick(singerName) {
-    this.setState({ selectedSinger: singerName});
-  }
-
-  componentDidMount() {
-    console.log('La app se ha cargado correctamente');
+  const handleArtistClick = (artistName) => {
+    setSelectedArtist(artistName);
   };
 
-  render() {
-    return (
-      <>
-        <div className='App'>
-          <Header onSingerClick={this.handleSingerClick}/>
-          <Songs selectedSinger={this.state.selectedSinger}/>
-        </div>
-      </>
-    );
+  const [handleResults, setHandleResults] = useState(null);
+
+  const results = (popularSongs) => {
+    setHandleResults(popularSongs);
   }
-}
+
+  const [librarySongs, setLibrarySongs] = useState(() => {
+    const savedLibrary = localStorage.getItem('library');
+    return savedLibrary ? JSON.parse(savedLibrary) : [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem('library', JSON.stringify(librarySongs));
+    console.log('Actualizando biblioteca...')
+  }, [librarySongs]);
+
+  const songAdded = (song) => {
+    setLibrarySongs((prevSongs) => {
+      const songExists = prevSongs.some((item) => item.id === song.id);
+      return songExists ? prevSongs : [...prevSongs, song];
+    });
+  }
+
+  const deleteSong = (id) => {
+    setLibrarySongs((prevSongs) => prevSongs.filter((song) => song.id !== id));
+  }
+
+  return (
+    <>
+      <div className='App'>
+        <Header 
+          onArtistClick={handleArtistClick} 
+          librarySongs={librarySongs}
+          onDeleteSong={deleteSong}
+        />
+        <SearchResults songsFound={results} onLibraryClick={songAdded}/>
+        <article className='info__details'>
+          <Songs selectedArtist={selectedArtist}/>
+          <SongsSelected handleResults={handleResults}/>
+        </article>
+      </div>
+    </>
+  )
+};
 
 export default App;

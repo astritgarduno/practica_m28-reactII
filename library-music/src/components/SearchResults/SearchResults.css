@@ -1,0 +1,114 @@
+h2 {
+    font-family: "Elms Sans", sans-serif;
+    color: #005353;
+}
+
+.search__container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+
+    .search__input {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+
+        input {
+            width: 200px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            color: #650d05;
+            font-weight: 500;
+            font-family: "Elms Sans", sans-serif;
+            font-size: 16px;
+            outline: none;
+            transition: outline-color 0.3s ease;
+        }
+
+        input:focus {
+            outline: 3px solid #650d05;
+        }
+
+        .search__btn {
+            padding: 5px 10px;
+            background-color: #650d05;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: "Elms Sans", sans-serif;
+
+            &:hover {
+                background-color: #87433d;
+            }
+        }    
+    }
+}
+
+.popular__songs--list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 15px;
+
+    .popular__song {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        padding: 10px;
+
+        img {
+            width: 80px;
+            height: 80px;
+            border-radius: 25px;
+        }
+        
+        h3 {
+            font-family: "Elms Sans", sans-serif;
+            font-weight: 500;
+            color: #000;
+            text-align: center;
+        }
+
+        .library__icon {
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+        }
+    }
+
+    .popular__song--selected {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        border: 2px solid #005353;
+        background-color: #005353;
+        border-radius: 10px;
+        padding: 5px;
+
+        img {
+            width: 80px;
+            height: 80px;
+            border-radius: 25px;
+        }
+        
+        h3 {
+            font-family: "Elms Sans", sans-serif;
+            font-weight: 500;
+            color: #fff;
+            text-align: center;
+        }
+
+        .library__icon {
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+        }
+    }
+}
